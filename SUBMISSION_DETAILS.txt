@@ -1,0 +1,22 @@
+PROJECT SUBMISSION DETAILS
+
+Project: Transformer Health Prediction Using IoT Telemetry
+Student: Aksh Choudhary
+Roll Number: 2300320210009
+Institution: ABES Engineering College (ABES EC)
+Department: Electrical and Electronics Engineering
+Academic Session: 2024-2027 (as shown in the submitted report)
+
+Evaluator feedback:
+"Insufficient Data (Live Dashboard Link/File, Github Link, Complete Source Code are Missing)"
+
+Items to provide:
+1. Complete source code.
+2. GitHub repository URL.
+3. Live dashboard URL or dashboard file.
+4. Genuine screenshots and actual test evidence.
+
+Important:
+The included dataset is synthetic demonstration data. Do not claim it is real transformer data.
+The local Streamlit dashboard is not a public live link until deployed.
+The ESP32 firmware is a starter template; sensor interfaces and broker details must be configured and tested.
